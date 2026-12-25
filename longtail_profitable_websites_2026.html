@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 英文推特（X）“人少但很赚钱”长尾独立网站调研表</title>
+<style>
+    :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --primary: #0f766e;
+        --header-bg: #134e4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 24px;
+        line-height: 1.55;
+    }
+    .container {
+        max-width: 1700px;
+        margin: 0 auto;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+        padding: 24px 28px;
+        border: 1px solid var(--border);
+    }
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-end;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 16px;
+        margin-bottom: 20px;
+        gap: 12px;
+    }
+    .header h1 {
+        margin: 0 0 6px 0;
+        font-size: 22px;
+        color: #0f172a;
+    }
+    .header p {
+        margin: 0;
+        font-size: 13.5px;
+        color: var(--muted);
+    }
+    .summary-pills {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .pill {
+        background: #f0fdfa;
+        color: #115e59;
+        border: 1px solid #99f6e4;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+    .table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        min-width: 1480px;
+    }
+    thead th {
+        background-color: var(--header-bg);
+        color: #ffffff;
+        font-weight: 600;
+        text-align: left;
+        padding: 12px 10px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        white-space: nowrap;
+    }
+    tbody tr:nth-child(even) {
+        background-color: #f8fafc;
+    }
+    tbody tr:hover {
+        background-color: #f0fdfa;
+    }
+    td {
+        padding: 12px 10px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+    }
+    .col-id { width: 42px; text-align: center; font-weight: 700; color: var(--muted); }
+    .col-author { width: 185px; }
+    .col-tweet { width: 225px; }
+    .col-pos { width: 150px; }
+    .col-url { width: 165px; word-break: break-all; }
+    .col-play { width: 235px; }
+    .col-need { width: 195px; }
+    .col-age { width: 130px; }
+    .col-traffic { width: 210px; }
+    .tweet-box {
+        background: #f1f5f9;
+        border-left: 3px solid #0d9488;
+        padding: 6px 8px;
+        border-radius: 4px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        color: #1e293b;
+        margin-bottom: 6px;
+    }
+    .views-tag {
+        font-weight: 600;
+        color: #475569;
+        font-size: 12px;
+    }
+    .rev-tag {
+        display: inline-block;
+        margin-top: 4px;
+        font-weight: 700;
+        color: #b45309;
+        background: #fef3c7;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 11.5px;
+    }
+    .badge-gray {
+        display: inline-block;
+        background: #e2e8f0;
+        color: #334155;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 11px;
+        margin-top: 4px;
+    }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer-note {
+        margin-top: 16px;
+        padding: 14px 16px;
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        border-radius: 8px;
+        font-size: 12.5px;
+        color: #166534;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div>
+            <h1>2026 英文推特（X）“粉丝少但高利润”长尾独立网站调研表</h1>
+            <p>专门筛选 X 粉丝仅几百至几千、单条推文阅读几百到几千，但靠 Google SEO / 垂直痛点做到月入数千至数万美元的静默印钞机</p>
+        </div>
+        <div class="summary-pills">
+            <span class="pill">收录 10 个长尾高利润样本</span>
+            <span class="pill">月营收区间：$230 – $36,000 MRR</span>
+            <span class="pill">可直接发群下载打开</span>
+        </div>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>作者 / X 粉丝量 / 公开月营收</th>
+                    <th>原推文摘要 & 推文阅读量</th>
+                    <th>主要流量来源与外链位置</th>
+                    <th>网站链接</th>
+                    <th>打开页面实际玩一玩（功能与收费点）</th>
+                    <th>满足的核心刚需</th>
+                    <th>上线时长</th>
+                    <th>Similarweb 近 28 天访问量特征</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+    <tr>
+        <td class="col-id">01</td>
+        <td class="col-author">
+            <strong>Angus Cheng (@BallerIndustry)</strong><br>
+            <span class="badge badge-gray">👤 约 2,000–4,000 粉（极低调）</span><br>
+            <span class="rev-tag">💰 $16,000/月 MRR（年营收超 31.8 万美元，运营成本仅 $500/月）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"Bank Statement Converter revenue by year. 2021 $3,181.72 2022 $49,427.67 2023 $147,336.55 2024 $318,112.61"</div>
+            <div class="views-tag">👀 1.7 万 (17K)｜180 点赞｜88 收藏</div>
+        </td>
+        <td class="col-pos">个人主页 Bio 直链 + 博客长尾文章导流（日常极少刷屏发推，纯靠年度营收截图出圈）</td>
+        <td class="col-url"><a href="https://bankstatementconverter.com/" target="_blank" rel="noopener">https://bankstatementconverter.com/</a></td>
+        <td class="col-play">打开就是一个朴素到极致的上传框，把银行寄来的 PDF 格式账单拖进去，几秒钟精准提取成会计做账能直接用的 Excel / CSV 表格，支持全球 600 多家银行排版与扫描件。</td>
+        <td class="col-need">全球大量小微企业主、会计师和报税人每月要手动把银行 PDF 账单敲进 Excel，极枯燥且易出错，愿意为省事直接付 $30–$99/月。</td>
+        <td class="col-age">运营约 5 年（2021 年 4 月香港个人业余启动，完全无融资）</td>
+        <td class="col-traffic">Similarweb 估算月访问量约 38,000 次（每周约 4,200 独立用户），全球排名 #230 万名开外，但 B2B 付费转化率极高，90%+ 流量来自 Google 搜索长尾词。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">02</td>
+        <td class="col-author">
+            <strong>Brian Millot (@brian_millot)</strong><br>
+            <span class="badge badge-gray">👤 约 3,678 粉（2026 年 8 月仅 500 粉）</span><br>
+            <span class="rev-tag">💰 $3,000+/月 MRR（双站合计，单日经常进账 $200+）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"$238 in sales today 💰 $199 for the LaunchIt directory submission package. $39 from a Blipix renewal. Some days it's Blipix, some days it's LaunchIt. But every day, something sells."</div>
+            <div class="views-tag">👀 1,153 浏览｜34 点赞</div>
+        </td>
+        <td class="col-pos">个人主页 Bio 挂 4 个小站链接，日常发营收战报带数据图，引导点击主页或评论区</td>
+        <td class="col-url"><a href="https://launchit.fast/" target="_blank" rel="noopener">https://launchit.fast/</a></td>
+        <td class="col-play">专门面向独立开发者的新品发布目录站（收录超 640 款产品），免费提交基础展示，花 $19.99–$199 买置顶曝光与高权重外链包；名下另有一款免露脸短视频生成页 blipix.pro。</td>
+        <td class="col-need">切中 2026 年海量 Vibe Coder“网站 1 天做好了，但没人看、缺早期 SEO 外链”的焦虑，完美实现“给淘金者卖水”。</td>
+        <td class="col-age">运营约 4–6 个月（2026 年下半年起盘，粉丝从 500 慢涨到 3,600+）</td>
+        <td class="col-traffic">长尾垂直小站，blipix.pro 在 Similarweb 全球排名约 #522 万，月访客数千至上万级别，但客单价高（$39–$199），极小流量即可养活个人。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">03</td>
+        <td class="col-author">
+            <strong>Eric Djavid (@ericdjav)</strong><br>
+            <span class="badge badge-gray">👤 约 2,000–3,000 粉</span><br>
+            <span class="rev-tag">💰 $1,700/月 MRR（旗下 2 款轻量工具稳定订阅）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"One year ago, my apps made $0. Today: $1,626 MRR. A laptop and some wifi can change your life trajectory. Mine did. Just fucking start."</div>
+            <div class="views-tag">👀 6,352 浏览｜131 点赞｜17 收藏</div>
+        </td>
+        <td class="col-pos">主贴晒 Stripe 收款截图，具体产品链接置于个人主页简介（如 Lewis、BlablaFrench）</td>
+        <td class="col-url"><a href="https://x.com/ericdjav" target="_blank" rel="noopener">https://x.com/ericdjav</a></td>
+        <td class="col-play">边环球旅行边维护的极简垂直学习与效率网页应用（如针对法语口语细分场景的练习工具 BlablaFrench 等），界面克制、功能单一。</td>
+        <td class="col-need">典型“数字游民被动副业”样本，不追求百万级流量，只服务几百个愿意每月掏 $10–$20 解决特定学习/工作痛点的精准用户。</td>
+        <td class="col-age">运营约 1 年（2025 年底至 2026 年底从 $0 爬坡至 $1,700 MRR）</td>
+        <td class="col-traffic">高度长尾流量（月访客数千级别），Similarweb 公开免费版未入主榜，完全依靠细分关键词与口碑留存。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">04</td>
+        <td class="col-author">
+            <strong>Caspar Wrobel (@casparwrobel)</strong><br>
+            <span class="badge badge-gray">👤 约 3,000–5,000 粉</span><br>
+            <span class="rev-tag">💰 $11,000+/月 MRR（稳定盈利多年）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（长期分享在线计分板网页的 SEO 慢增长与免费增值转化复盘）"</div>
+            <div class="views-tag">👀 单条推文通常 1,000–8,000 浏览</div>
+        </td>
+        <td class="col-pos">主打 Google 搜索自然流量，X 仅作为个人日志与同行交流窗口</td>
+        <td class="col-url"><a href="https://keepthescore.com/" target="_blank" rel="noopener">https://keepthescore.com/</a></td>
+        <td class="col-play">打开网页 3 秒就能创建一个在线电子计分板或排行榜，支持直接投屏到体育馆大屏幕或嵌入 OBS 直播间；基础计分免费，去广告/自定义品牌 Logo 收费。</td>
+        <td class="col-need">学校运动会、业余球赛、线下桌游店、Twitch 游戏主播急需一个“免安装、点开网址就能改比分投屏”的网页工具。</td>
+        <td class="col-age">运营约 6 年（从个人业余小项目逐步长成月入过万美金的单兵印钞机）</td>
+        <td class="col-traffic">Similarweb 2026 年 11 月数据显示月访问量达 118,200 次（11.82 万），平均访问时长 1 分 59 秒，美国图形与设计类目排 #772。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">05</td>
+        <td class="col-author">
+            <strong>Lukas Hermann (@_lhermann)</strong><br>
+            <span class="badge badge-gray">👤 约 2.51 万粉（德国独立开发者）</span><br>
+            <span class="rev-tag">💰 $20,000–$25,000/月 MRR（利润率高达 85%，服务器成本仅 €150/月）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"To put this into context: I am a SaaS founder, bootstrapped, solo, $20k+ MRR, and this is a hardware product. It's my answer to 'SaaS is dead'"</div>
+            <div class="views-tag">👀 3,127–14.3 万浏览（单条置顶长推 14.3 万）</div>
+        </td>
+        <td class="col-pos">个人主页置顶导流，产品本身 60% 流量靠 Google SEO 与产品内免费版 Logo 裂变</td>
+        <td class="col-url"><a href="https://stagetimer.io/" target="_blank" rel="noopener">https://stagetimer.io/</a></td>
+        <td class="col-play">专为线下发布会、演唱会、大学考场设计的“远程遥控网页倒计时器”：控台电脑打开一个网页控制时间，演讲者手机/舞台提词器打开另一个链接实时同步看剩余秒数。</td>
+        <td class="col-need">会议主办方、视频制作团队和高校监考老师急需跨设备同步倒计时，愿意花几十美元买“10 天活动通行证”或按月订阅。</td>
+        <td class="col-age">运营约 5 年（2021 年周末用 2 天写出初版发到 Reddit 起步）</td>
+        <td class="col-traffic">Similarweb 稳定在数万级月访问量，60% 来自自然搜索，免费版倒计时画面自带 Stagetimer 标识带来 30% 行业推荐裂变。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">06</td>
+        <td class="col-author">
+            <strong>Dmytro Krasun (@DmytroKrasun)</strong><br>
+            <span class="badge badge-gray">👤 约 1.2 万粉</span><br>
+            <span class="rev-tag">💰 $36,000/月 MRR（400+ 付费企业客户，纯 API 自动化运行）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"ScreenshotOne is at ~$36K MRR and still growing. I run a developer tool, and despite all the predictions from big accounts and influencers on X, I still see demand."</div>
+            <div class="views-tag">👀 数千至数万浏览</div>
+        </td>
+        <td class="col-pos">靠免费附赠的“Open Graph 预览检测小工具”单页吸引外链，再转化开发者购买截图 API</td>
+        <td class="col-url"><a href="https://screenshotone.com/" target="_blank" rel="noopener">https://screenshotone.com/</a></td>
+        <td class="col-play">把“打开浏览器给网页高清截图、自动屏蔽 Cookie 弹窗和广告”封装成一个极简网页和 API 接口，开发者无需自己维护无头浏览器集群。</td>
+        <td class="col-need">做 AI 代理、SEO 监控、社交媒体卡片生成器的开发者需要稳定批量截取网页画面，每月几千万次调用全自动计费。</td>
+        <td class="col-age">运营约 4 年（2022 年 7 月从 $7 MRR 起步）</td>
+        <td class="col-traffic">Similarweb 2026 年 10–11 月环比增长 54.56%，编程与开发者软件类目排 #893，月访客数万级，绝大部分为高意向 B2B 开发者。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">07</td>
+        <td class="col-author">
+            <strong>Cyril Nicodème (@cnicodeme)</strong><br>
+            <span class="badge badge-gray">👤 约 3,000–5,000 粉（法国开发者）</span><br>
+            <span class="rev-tag">💰 $14,000/月 MRR（每周仅需处理约 10 封客服邮件）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（低调潜行型开发者，极少在 X 刷屏，靠 Indie Hackers 与博客公开营收里程碑）"</div>
+            <div class="views-tag">👀 几百至几千浏览（典型的“不靠推文热度赚钱”）</div>
+        </td>
+        <td class="col-pos">46% 流量来自 Google 搜索长尾词（如 HTML to PDF API）及 Quora/技术社区回答</td>
+        <td class="col-url"><a href="https://pdfshift.io/" target="_blank" rel="noopener">https://pdfshift.io/</a></td>
+        <td class="col-play">极致单点工具：把任何一段 HTML 网页代码通过 API 一键转换成高保真 PDF 文件，AWS 自动扩缩容，几乎零人工干预。</td>
+        <td class="col-need">SaaS 网站和电商系统需要自动给客户生成 PDF 发票、电子合同或数据报表，自己写渲染引擎极易乱码。</td>
+        <td class="col-age">运营约 8 年（2018 年上线，做过 70 个小项目后跑出的核心印钞机）</td>
+        <td class="col-traffic">Similarweb 月访问量数万级别，属于典型的“搜到即用、接入即长期自动扣费”的管道型静默生意。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">08</td>
+        <td class="col-author">
+            <strong>Léo Baecker (@leobaecker)</strong><br>
+            <span class="badge badge-gray">👤 约 2,000–4,000 粉</span><br>
+            <span class="rev-tag">💰 $11,000/月 MRR（单人全自动运营）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（公开拆解如何靠“网页变化监控”这一极窄功能做到月入 1.1 万美金）"</div>
+            <div class="views-tag">👀 几百至数千浏览</div>
+        </td>
+        <td class="col-pos">靠免费公开状态页（Status Page）在客户网站底部挂标实现 B2B 自然裂变</td>
+        <td class="col-url"><a href="https://hyperping.io/" target="_blank" rel="noopener">https://hyperping.io/</a></td>
+        <td class="col-play">输入任意网址，每隔几十秒自动检测服务器是否宕机或网页特定文字是否被篡改，一旦异常立刻发邮件/Slack 报警，并生成高颜值故障状态页。</td>
+        <td class="col-need">中小网站与独立开发者害怕半夜网站挂了不知道导致丢单，愿意每月花 $14–$74 买一份“安心监控”。</td>
+        <td class="col-age">运营约 5–6 年</td>
+        <td class="col-traffic">Similarweb 月访问量数万级别，用户平均停留时间长，一旦接入监控几乎不会取消订阅（极低流失率）。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">09</td>
+        <td class="col-author">
+            <strong>Martin Donadieu (@martindonadieu)</strong><br>
+            <span class="badge badge-gray">👤 约 1.21 万粉</span><br>
+            <span class="rev-tag">💰 $35,000/月 MRR（1,239 个活跃订阅，累计营收超 64.8 万美元）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"Ship Capacitor apps without the wait. Build with your AI coding agent, ship fixes in minutes..."</div>
+            <div class="views-tag">👀 数千至数万浏览</div>
+        </td>
+        <td class="col-pos">依靠 GitHub 开源项目导流 + X 每日真实 Stripe 收益数据透明展示</td>
+        <td class="col-url"><a href="https://capgo.app/" target="_blank" rel="noopener">https://capgo.app/</a></td>
+        <td class="col-play">专为用网页技术（CapacitorJS）打包做手机 App 的开发者提供“热更新”后台，改了网页代码无需重新提交苹果 App Store 漫长审核即可秒推给用户。</td>
+        <td class="col-need">2026 年大量用 AI 写网页并套壳上架手机端的开发者，最痛恨苹果审核慢、急需线上秒级修 Bug。</td>
+        <td class="col-age">运营约 5 年（2021 年 11 月在爱沙尼亚单人起步，现为 2–5 人微型团队）</td>
+        <td class="col-traffic">Similarweb 月访问量数万级，高度精准覆盖混合开发（Hybrid App）开发者群体，续费率极高。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">10</td>
+        <td class="col-author">
+            <strong>Nikhil (@Nikhonit)</strong><br>
+            <span class="badge badge-gray">👤 约 1,000 粉以内（纯素人冷启动）</span><br>
+            <span class="rev-tag">💰 $230/月 MRR（上线仅 15 天实现零粉丝从 0 破冰）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"How I Hit my First $230 MRR on Reddit With Zero Followers in 15 days. Tired of building with no audience? Here is the exact 5-step Reddit marketing playbook..."</div>
+            <div class="views-tag">👀 219–488 浏览（在 Reddit 斩获 67.5 万次阅读并导流成交）</div>
+        </td>
+        <td class="col-pos">X 上发冷启动战报复盘，实际成交流量全靠去 Reddit 垂直板块发帖挂评论区链接</td>
+        <td class="col-url"><a href="https://x.com/Nikhonit" target="_blank" rel="noopener">https://x.com/Nikhonit</a></td>
+        <td class="col-play">落地页快速搭建与验证工具 Landkit（用 Lovable 等 AI 建站工具快速生成），主推给同样没有粉丝的新手创业者做第一版官网。</td>
+        <td class="col-need">代表最真实的“X 零粉丝草根开发者”生存现状——推文哪怕只有几百阅读，只要产品切中垂直社区痛点，15 天内照样能跑通首批真实付费。</td>
+        <td class="col-age">上线不足 1 个月（2026 年最新冷启动实操案例）</td>
+        <td class="col-traffic">全新长尾站点，Similarweb 尚未收录；但单靠 Reddit 帖子 67.5 万曝光即带来了首批 1,000 名注册与 $230 经常性月收入。</td>
+    </tr>
+    
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer-note">
+        <strong>💡 长尾“闷声发财”独立站与爆款网红站的三大本质区别：</strong><br>
+        1. <strong>不靠推文阅读量变现</strong>：像 <code>BankStatementConverter</code>（月入 1.6 万美金）和 <code>PDFShift</code>（月入 1.4 万美金），作者在 X 上只有两三千粉、推文经常只有几百浏览，真正掏钱的客户全是从 <strong>Google 搜具体业务词</strong>（如“PDF 银行账单转 Excel”）点进来的企业与会计。<br>
+        2. <strong>免费版自带“物理级传播水印”</strong>：像 <code>Stagetimer</code>（月入 2 万美金）和 <code>KeepTheScore</code>（月入 1.1 万美金），用户把倒计时或计分板投屏到大会议室或直播间时，全场的同行都能看到角落里的网址，实现零成本 B2B 裂变。<br>
+        3. <strong>极致单点、零客服负担</strong>：几乎全是“输入 A -> 输出 B”的单一网页功能，服务器成本普遍在每月 $100–$500 之间，利润率高达 80% 以上。
+    </div>
+</div>
+</body>
+</html>

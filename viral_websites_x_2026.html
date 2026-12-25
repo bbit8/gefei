@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 英文推特（X）爆火独立网站与作者深度调研表（社群共享版）</title>
+<style>
+    :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --primary: #2563eb;
+        --header-bg: #1e293b;
+    }
+    * { box-sizing: border-box; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        margin: 0;
+        padding: 24px;
+        line-height: 1.55;
+    }
+    .container {
+        max-width: 1680px;
+        margin: 0 auto;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+        padding: 24px 28px;
+        border: 1px solid var(--border);
+    }
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-end;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 16px;
+        margin-bottom: 20px;
+        gap: 12px;
+    }
+    .header h1 {
+        margin: 0 0 6px 0;
+        font-size: 22px;
+        color: #0f172a;
+    }
+    .header p {
+        margin: 0;
+        font-size: 13.5px;
+        color: var(--muted);
+    }
+    .summary-pills {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .pill {
+        background: #eff6ff;
+        color: #1d4ed8;
+        border: 1px solid #bfdbfe;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+    .table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        min-width: 1450px;
+    }
+    thead th {
+        background-color: var(--header-bg);
+        color: #ffffff;
+        font-weight: 600;
+        text-align: left;
+        padding: 12px 10px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        white-space: nowrap;
+    }
+    tbody tr:nth-child(even) {
+        background-color: #f8fafc;
+    }
+    tbody tr:hover {
+        background-color: #f1f5f9;
+    }
+    td {
+        padding: 12px 10px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+    }
+    .col-id { width: 42px; text-align: center; font-weight: 700; color: var(--muted); }
+    .col-author { width: 155px; }
+    .col-tweet { width: 230px; }
+    .col-pos { width: 145px; }
+    .col-url { width: 165px; word-break: break-all; }
+    .col-play { width: 240px; }
+    .col-need { width: 195px; }
+    .col-age { width: 130px; }
+    .col-traffic { width: 210px; }
+    .tweet-box {
+        background: #f1f5f9;
+        border-left: 3px solid #64748b;
+        padding: 6px 8px;
+        border-radius: 4px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        color: #1e293b;
+        margin-bottom: 6px;
+    }
+    .views-tag {
+        font-weight: 700;
+        color: #dc2626;
+        font-size: 12px;
+    }
+    .badge {
+        display: inline-block;
+        padding: 2px 7px;
+        border-radius: 4px;
+        font-size: 11px;
+        font-weight: 600;
+        margin: 4px 0;
+    }
+    .badge-blue { background: #dbeafe; color: #1e40af; }
+    .badge-purple { background: #f3e8ff; color: #6b21a8; }
+    .badge-orange { background: #ffedd5; color: #9a3412; }
+    .meta-date { font-size: 11.5px; color: #64748b; }
+    a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .footer-note {
+        margin-top: 16px;
+        padding: 12px 16px;
+        background: #fefce8;
+        border: 1px solid #fef08a;
+        border-radius: 8px;
+        font-size: 12.5px;
+        color: #854d0e;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div>
+            <h1>2026 英文推特（X）爆火独立网站案例深度拆解表</h1>
+            <p>收录 12 个高传播力独立网站样本｜涵盖原推文案、阅读量、外链放置策略、实测玩法、核心痛点、上线时长及 Similarweb / 公开流量估算</p>
+        </div>
+        <div class="summary-pills">
+            <span class="pill">共收录 12 条实战样本</span>
+            <span class="pill">统计截止：2026 年 12 月</span>
+            <span class="pill">可直接发群下载打开</span>
+        </div>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>作者与赛道</th>
+                    <th>原推文摘要 & 阅读量</th>
+                    <th>网址放置位置与形式</th>
+                    <th>网站链接</th>
+                    <th>实际打开玩一玩（核心体验与变现）</th>
+                    <th>满足的核心需求</th>
+                    <th>上线时长</th>
+                    <th>Similarweb / 公开近 28 天访问量</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+    <tr>
+        <td class="col-id">01</td>
+        <td class="col-author">
+            <strong>Abhinav Jha (@AbhinavXJ)</strong><br>
+            <span class="badge badge-blue">免费工具单页</span><br>
+            <span class="meta-date">2026-11-30</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"college students thank me later https://t.co/RWRnTeTuaG"</div>
+            <div class="views-tag">🔥 6,920 万 (69.2M)｜108.5 万收藏</div>
+        </td>
+        <td class="col-pos">正文直放短链（无视频/无长文，纯 5 个单词钩子）</td>
+        <td class="col-url"><a href="https://jellykit.site" target="_blank" rel="noopener">https://jellykit.site</a></td>
+        <td class="col-play">打开即用，免登录集成 550+ 款高频实用工具（PDF 合并压缩、图片格式转换、JSON/CSV 清洗等），全部基于浏览器本地运算，文件不上传服务器；首页挂有 10 个赞助商 Logo 变现。</td>
+        <td class="col-need">解决学生及办公人群日常处理文档/图片需在多个广告弹窗付费站间来回切换、担心隐私泄露的痛点。</td>
+        <td class="col-age">上线约 1 个多月（2026 年 10 月底初版上线，11 月 30 日爆火）</td>
+        <td class="col-traffic">公开披露上线一周涌入 400 万+ 独立用户（活跃用户超百万级）；因系 .site 新域名，Similarweb 公开月报尚未完全收录或显示滞后。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">02</td>
+        <td class="col-author">
+            <strong>Neal Agarwal (@nealagarwal)</strong><br>
+            <span class="badge badge-purple">创意互动小游戏</span><br>
+            <span class="meta-date">2026-09-02</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"Made a sketch artist game where you have to draw the character based on witness testimony neal.fun/unusual-suspects/"</div>
+            <div class="views-tag">🔥 371 万 (3.71M)｜3.4 万点赞</div>
+        </td>
+        <td class="col-pos">正文直放短链 + 16 秒搞笑绘画对比演示视频</td>
+        <td class="col-url"><a href="https://neal.fun/unusual-suspects/" target="_blank" rel="noopener">https://neal.fun/unusual-suspects/</a></td>
+        <td class="col-play">扮演警察局素描师，听目击者用奇葩形容词描述嫌疑人特征（如“像刚睡醒的土豆”），用鼠标在画板上拼凑五官并提交对比相似度评分，极具魔性笑点。</td>
+        <td class="col-need">满足打工人/学生碎片时间摸鱼解压、以及在社交媒体晒出自己画的“灵魂嫌疑人画像”的社交分享欲。</td>
+        <td class="col-age">该单页上线约 3 个多月（2026 年 9 月初发布；主站 neal.fun 已运营多年）</td>
+        <td class="col-traffic">主站 neal.fun 2026 年 11 月 Similarweb 估算访问量高达 1,200 万次（Semrush 同月估算达 2,233 万次），平均停留 6 分 45 秒。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">03</td>
+        <td class="col-author">
+            <strong>Neal Agarwal (@nealagarwal)</strong><br>
+            <span class="badge badge-purple">创意互动小游戏</span><br>
+            <span class="meta-date">2026-06-18</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"Made a site that takes objects from wikipedia and turns them into endless I Spy > neal.fun/wiki-spy/"</div>
+            <div class="views-tag">🔥 383 万 (3.83M)｜3.85 万点赞</div>
+        </td>
+        <td class="col-pos">正文直放短链 + 实机寻找物品录屏演示</td>
+        <td class="col-url"><a href="https://neal.fun/wiki-spy/" target="_blank" rel="noopener">https://neal.fun/wiki-spy/</a></td>
+        <td class="col-play">自动抓取维基百科词条里的海量透明底实物照片堆满整个屏幕，让你在杂乱无章的物品堆里限时找出指定目标（经典《I Spy》视觉寻宝玩法），关卡无限生成。</td>
+        <td class="col-need">利用维基百科现成图库实现零美术成本的“上头级”杀时间小游戏，治愈无聊与强迫症。</td>
+        <td class="col-age">上线约 6 个月（2026 年 6 月中旬发布）</td>
+        <td class="col-traffic">依托 neal.fun 主站流量池，主站近 28 天（2026 年 11 月）Similarweb 估算访问量约 1,200 万次，全球排名 #3,346。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">04</td>
+        <td class="col-author">
+            <strong>Timo (@timo_rf)</strong><br>
+            <span class="badge badge-orange">社交裂变生成页</span><br>
+            <span class="meta-date">2026-11-30</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"I generated a 2026 X wrapped for all my followers! Grab yours at x-wrapped.timo.gg"</div>
+            <div class="views-tag">🔥 280 万 (2.80M)｜1.68 万收藏</div>
+        </td>
+        <td class="col-pos">正文直放网址 + 13 张个人年度数据卡片轮播图（主贴限制仅部分人可回复）</td>
+        <td class="col-url"><a href="https://x-wrapped.timo.gg/" target="_blank" rel="noopener">https://x-wrapped.timo.gg/</a></td>
+        <td class="col-play">输入 X 用户名（无需授权密码），自动统计你 2026 全年发帖数、总浏览量、最爱发“lol/😂”次数、最活跃时段，还设有全站“最爱晒老婆榜”等趣味排行榜；页面顶部嵌入 3 个赞助广告位。</td>
+        <td class="col-need">借势年底 Spotify Wrapped 怀旧潮，满足 X 重度用户的年终社交炫耀欲与榜单攀比心理。</td>
+        <td class="col-age">上线约 25 天（2026 年 11 月 30 日发布，专吃 12 月季节性红利）</td>
+        <td class="col-traffic">网站公开计数器显示已统计超 25,875 名活跃用户数据；因系 .gg 短期热点子域名，Similarweb 尚未生成独立月度榜单数据。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">05</td>
+        <td class="col-author">
+            <strong>Pieter Levels (@levelsio)</strong><br>
+            <span class="badge badge-purple">AI 极速网页游戏</span><br>
+            <span class="meta-date">2025-02-25（2026 下半年持续迭代）</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"IT WORKS!!!!! A FULL multiplayer with Python websockets server that receives and broadcasts all player positions every 100ms... fly.pieter.com"</div>
+            <div class="views-tag">🔥 1,340 万 (13.4M)｜1.5 万点赞</div>
+        </td>
+        <td class="col-pos">正文直放域名 + 1 分 29 秒多人联机飞行实机录屏</td>
+        <td class="col-url"><a href="https://fly.pieter.com/" target="_blank" rel="noopener">https://fly.pieter.com/</a></td>
+        <td class="col-play">浏览器打开直接驾驶飞机在 3D 城市上空自由飞行、空战，每架红飞机都是全球真实在线玩家（100ms 同步位置）；游戏内直接售卖 $29.99 的 F-16 战机皮肤及空中飞艇广告位。</td>
+        <td class="col-need">“免下载、点开即联机”的即时爽感，外加验证“纯 AI 写代码能否做出多人在线 3D 游戏”的围观好奇心。</td>
+        <td class="col-age">运营约 1 年 10 个月（2025 年 2 月底上线，2026 年持续通过新战机更新维持热度）</td>
+        <td class="col-traffic">2026 年 9 月 Similarweb 数据显示单月环比增长 14.99%，跳出率 88.3%（典型社媒脉冲流量特征），日常维持数万级月访客。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">06</td>
+        <td class="col-author">
+            <strong>JG (@gritty_grossman)</strong><br>
+            <span class="badge badge-blue">实时公共数据单页</span><br>
+            <span class="meta-date">2026-12-21</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"Someone built a live 3D map of the subway that shows where trains actually are in real time... (subwaze.io)"</div>
+            <div class="views-tag">🔥 数十万级全网跨平台引爆（上线 30 小时站内 20 万访问）</div>
+        </td>
+        <td class="col-pos">主贴放 3D 地铁实时移动演示视频，网站名/链接置于括号或评论区引导访问</td>
+        <td class="col-url"><a href="https://subwaze.io/" target="_blank" rel="noopener">https://subwaze.io/</a></td>
+        <td class="col-play">接入纽约地铁（MTA）官方实时数据接口，每 20 秒刷新全城 472 个站点与所有运行列车的精确位置，支持跟随某趟列车视角沉浸式“云乘车”、查最近站点与延误预警。</td>
+        <td class="col-need">解决纽约通勤族嫌官方静态地铁图晦涩难懂的痛点，同时满足外地网友“上帝视角俯瞰超级大都市脉搏”的解压观赏欲。</td>
+        <td class="col-age">上线仅 3~4 天（2026 年 12 月 21 日刚刚作为业余项目发布）</td>
+        <td class="col-traffic">作者公开披露上线前 30 小时即斩获 10 万独立访客、20 万次浏览；因刚上线 4 天，Similarweb 尚未收录最新月度数据。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">07</td>
+        <td class="col-author">
+            <strong>Rob Hallam (@robj3d3)</strong><br>
+            <span class="badge badge-orange">AI 蹭热点目录页</span><br>
+            <span class="meta-date">2026-07-29</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"SaaS is dead. Most subscriptions are just a prompt. Can I Vibecode It? gives you the prompts. Copy. Paste. Cancel."</div>
+            <div class="views-tag">🔥 29.3 万 (293K)（含主贴与系列引爆帖）</div>
+        </td>
+        <td class="col-pos">主贴放 51 秒演示视频，产品链接放评论区及主页置顶 card 卡片</td>
+        <td class="col-url"><a href="https://canivibecodeit.com/" target="_blank" rel="noopener">https://canivibecodeit.com/</a></td>
+        <td class="col-play">收录 1,093 款常见付费 SaaS 软件，按“🟢 AI 一句话就能复刻 / 🟡 周末项目 / 🔴 别折腾”分级打分，并直接提供一键复制的复刻提示词及 2,368 个免费开源平替；页面出售 $1,000/月的赞助位。</td>
+        <td class="col-need">迎合开发者与创业者“用 AI 省下高昂软件订阅费”的省钱心理，以及吃瓜“哪些 SaaS 要被 AI 淘汰”的行业八卦欲。</td>
+        <td class="col-age">上线约 5 个月（2026 年 7 月 29 日花 5 小时极速搭建上线）</td>
+        <td class="col-traffic">网站公开实时看板（/stats & /audience）显示：近 30 天（11/20–12/20）独立访客 15,919 人、页面浏览 59,657 次；累计总浏览超 111.7 万次。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">08</td>
+        <td class="col-author">
+            <strong>Marc Lou (@marclou)</strong><br>
+            <span class="badge badge-purple">AI 极速网页小游戏</span><br>
+            <span class="meta-date">2026-12-23</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">""build Age of Empires but with ants" After seeing @montakaoh's app, I asked GPT 6.3 Astra to build me an RTS game where ants are the main characters. It took 31 minutes..."</div>
+            <div class="views-tag">🔥 7.6 万 (76K)｜620 点赞（发布仅 1 天持续发酵）</div>
+        </td>
+        <td class="col-pos">正文开头第一行直接放 Vercel 演示链接 + 10 秒蚂蚁战争实机视频</td>
+        <td class="col-url"><a href="https://ants-of-empire.vercel.app/" target="_blank" rel="noopener">https://ants-of-empire.vercel.app/</a></td>
+        <td class="col-play">网页版《帝国时代》蚂蚁版即时战略（RTS）小游戏，指挥工蚁采集食物、建造蚁巢、训练兵蚁与敌对蚁群对战，全程由 GPT 6.3 Astra 在 31 分钟内生成。</td>
+        <td class="col-need">满足独立开发者对“最新大模型 30 分钟能写出多复杂可玩游戏”的技术好奇心与怀旧 RTS 爽感。</td>
+        <td class="col-age">上线仅 1 天（2026 年 12 月 23 日发布）</td>
+        <td class="col-traffic">托管于免费二级域名 vercel.app 且刚上线 24 小时，Similarweb 无独立主域统计（依推文转化估算首日约数千至上万体验访客）。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">09</td>
+        <td class="col-author">
+            <strong>Zara Zhang (@zarazhangrui)</strong><br>
+            <span class="badge badge-purple">AI 互动网页生成工具</span><br>
+            <span class="meta-date">2026-12-21</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"This year I grew my X from 24k to almost 100k followers. Now I'm open-sourcing my Twitter Analytics & my playbook. Here's a 14-page deck..."</div>
+            <div class="views-tag">🔥 23.1 万 (231.1K)｜3,232 收藏</div>
+        </td>
+        <td class="col-pos">主贴放 17 分钟长视频干货（不放外链防限流），互动网页链接放在评论区第一条（zara.pomelo.app/twitter-2026/）</td>
+        <td class="col-url"><a href="https://pomelo.app/" target="_blank" rel="noopener">https://pomelo.app/</a></td>
+        <td class="col-play">主打“消灭 AI 廉价审美（AI Slop）”的互动网页与演示文稿生成工具，用户通过参考图发现与视觉提示词，一键生成高颜值、可交互分享的网页 Deck（如她的 14 页涨粉复盘页）。</td>
+        <td class="col-need">解决非设计师用 AI 生成网页/PPT 千篇一律太丑、缺乏高级视觉审美表达的痛点。</td>
+        <td class="col-age">上线约 1~2 个月（2026 年 11–12 月密集推向市场）</td>
+        <td class="col-traffic">目前处于早期社媒冷启动阶段（单条推文为产品导流数万点击），Similarweb 公开免费版暂未收录月度估算数据。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">10</td>
+        <td class="col-author">
+            <strong>半田壮玄 / Sogen Handa (@sogen_handa)</strong><br>
+            <span class="badge badge-purple">社会实验交互网页</span><br>
+            <span class="meta-date">2026-11-28</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（日文原推：故意在脆弱 WordPress 蜜罐网站填入 6 亿条 AI 生成的虚假个人信息，并实时可视化全球黑客攻击来源）"</div>
+            <div class="views-tag">🔥 660 万+ (6.6M+)｜6.7 万点赞</div>
+        </td>
+        <td class="col-pos">主贴放实时攻击地图演示视频与项目说明，具体蜜罐后台地址为防滥用未公开直接入口，仅展示实时可视化界面</td>
+        <td class="col-url"><a href="https://explainx.ai/blog/sogen-handa-600-million-ai-fake-records-vulnerable-wordpress-honeypot-stolen-data-claimed-vs-verified-december-2026" target="_blank" rel="noopener">https://explainx.ai/blog/sogen-handa-600-million-ai-fake-records-vulnerable-wordpress-honeypot-stolen-data-claimed-vs-verified-december-2026</a></td>
+        <td class="col-play">一个故意留有漏洞的“数据蜜罐”艺术装置网页，里面塞满 6 亿条 AI 伪造的姓名、生日、住址和银行账号，网页大屏实时闪烁全球黑客爬虫试图窃取这些假数据的动态轨迹。</td>
+        <td class="col-need">用“给黑产数据库注水”的反叛极客浪漫，回应大众对个人信息频繁泄露的无力感，引发科技媒体与网友的自发传播。</td>
+        <td class="col-age">上线约 1 个月（2026 年 11 月底发布，并定于 2027 年 1 月在横滨展出）</td>
+        <td class="col-traffic">因项目刻意隐藏真实蜜罐域名以防恶意攻击，Similarweb 无公开访问量统计；全网媒体与 X 二次传播阅读量超千万。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">11</td>
+        <td class="col-author">
+            <strong>Marie Martens (@MarieMartens)</strong><br>
+            <span class="badge badge-blue">极简免费工具单页</span><br>
+            <span class="meta-date">2026 下半年持续更新</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（高频 Build in Public 复盘帖：分享如何靠永久免费、像写文档一样简单的单页表单工具实现零广告费自然裂变）"</div>
+            <div class="views-tag">🔥 单条增长复盘帖通常 5 万~30 万浏览</div>
+        </td>
+        <td class="col-pos">主贴放数据截图或产品更新 GIF，链接置于评论区或个人主页置顶</td>
+        <td class="col-url"><a href="https://tally.so/" target="_blank" rel="noopener">https://tally.so/</a></td>
+        <td class="col-play">打开网页像用 Notion 写空白文档一样直接敲字就能生成高颜值在线表单与问卷，无限表单、无限提交全部免费，仅在表单底部保留“Made with Tally”病毒式水印。</td>
+        <td class="col-need">解决传统表单工具（如 Typeform）免费版限制极死、配置繁琐且价格昂贵的痛点。</td>
+        <td class="col-age">运营约 6 年（2020 年创立，2026 年已做到 600 万美元年经常性收入）</td>
+        <td class="col-traffic">Similarweb 2026 年 11 月全球排名高达 #4,061（美国图形与网页设计类目 #29），月访问量稳定在数百万级别，自然搜索占比 98.27%。</td>
+    </tr>
+    
+    <tr>
+        <td class="col-id">12</td>
+        <td class="col-author">
+            <strong>Iuliia Shnai (@iuliia_shnai)</strong><br>
+            <span class="badge badge-blue">开源文档分享单页</span><br>
+            <span class="meta-date">2026 下半年持续更新</span>
+        </td>
+        <td class="col-tweet">
+            <div class="tweet-box">"（高频 Build in Public 帖：公开两人团队如何靠文档分享链接自带品牌露出，把开源版 DocSend 做到 400 万美金 ARR）"</div>
+            <div class="views-tag">🔥 单条干货复盘帖 3 万~20 万浏览</div>
+        </td>
+        <td class="col-pos">主贴放营收曲线/转化漏斗截图，产品链接置于评论区第一条</td>
+        <td class="col-url"><a href="https://www.papermark.com/" target="_blank" rel="noopener">https://www.papermark.com/</a></td>
+        <td class="col-play">上传 PDF 商业计划书或合同生成专属追踪网页链接，发送给投资人或客户后，能实时看到对方每一页停留了几秒、是否转发给他人。</td>
+        <td class="col-need">创业者与销售人员急需知道“发出去的 BP/报价单对方到底看了没有”，且不愿支付传统企业级工具的高昂年费。</td>
+        <td class="col-age">运营约 3 年（2023 年开源起步，2026 年两人团队实现 400 万美元 ARR）</td>
+        <td class="col-traffic">Similarweb 2026 年 11 月全球排名 #127,000（环比上升 7.69%），平均每次访问浏览 5.85 页、停留 3 分 16 秒，用户粘性极高。</td>
+    </tr>
+    
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer-note">
+        <strong>💡 社群共学规律总结（2026 下半年 X 平台实测）：</strong><br>
+        1. <strong>外链放置规律</strong>：带演示视频的帖子普遍将链接放在<strong>评论区第一条</strong>或主页卡片以规避主贴外链限流；极少数纯短文本（如 AbhinavXJ 仅 5 个单词 + 短链）靠极高“收藏率（超 100 万次）”强行冲破算法限制。<br>
+        2. <strong>流量数据说明</strong>：上线不足 1 个月的爆款新域名（如 <code>jellykit.site</code>、<code>subwaze.io</code>、<code>x-wrapped.timo.gg</code>）在 Similarweb 免费版中通常存在 3–4 周收录延迟，表中已同步补充作者公开的实时后台与第三方统计数据作为参考。
+    </div>
+</div>
+</body>
+</html>
